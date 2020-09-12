@@ -1,4 +1,3 @@
-# Slider widget
 ## class Slider(builtins.object)
 ### Description
 It can be used to select a value from a range from 0 to a maximum value
