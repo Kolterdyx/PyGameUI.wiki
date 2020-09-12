@@ -1,4 +1,3 @@
-# CheckBox Widget
 ## class CheckBox(builtins.object)
 
 ### Description
