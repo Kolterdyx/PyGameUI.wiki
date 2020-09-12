@@ -5,7 +5,7 @@ This is the PyGameUI Documentation, written in MarkDown, because I can't figure 
 
 * [Installation](https://github.com/Kolterdyx/PyGameUI#installation)
 * [Widget Documentation](widgets.md)
-  * [Entry](widgets/entry.md)
+  * [Entry](entry.md)
   * [Button](widgets/button.md)
   * [CheckBox](widgets/checkbox.md)
   * [Slider](widgets/slider.md)
