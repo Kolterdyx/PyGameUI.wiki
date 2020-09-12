@@ -7,10 +7,10 @@
 
 ### Code Requirements
 
-* Pygame imported
-* A main class with a `screen` attribute of type `pygame.Surface`
-* An update function
-* An event loop
+* Pygame imported.
+* A main class with a `screen` attribute of type `pygame.Surface`.
+* An update function.
+* An event loop/listening.
 
 #### Minimal code required
 ```python
@@ -46,34 +46,33 @@ pygame.init()
 
 
 class Main:
-	def __init__(self):
-		self.screen = pygame.display.set_mode((600, 600))
-		entry = pgui.Entry(self)
-		button = pgui.Button(self, func=self.print_text)
+    def __init__(self):
+        self.screen = pygame.display.set_mode((600, 600))
+        self.entry = pgui.Entry(self)
+        self.button = pgui.Button(self, func=self.print_text)
 
-		self.entry.move(50, 50)
-		self.button.move(50, 100)
+        self.entry.move(50, 50)
+        self.button.move(50, 100)
 
-		self.widgets = [self.entry, self.button]
+        self.widgets = [self.entry, self.button]
 
-	def print_text(self):
-		print(self.entry.text)
+    def print_text(self):
+        print(self.entry.text)
 
-	def update(self):
-		self.screen.fill((60, 60, 60))
-		for w in self.widgets:
-			w.update()
-		pygame.display.flip()
+    def update(self):
+        self.screen.fill((60, 60, 60))
+        for w in self.widgets:
+            w.update()
+        pygame.display.flip()
 
-	def events(self):
-		for event in pygame.event.get():
-			pass
+    def events(self):
+        pygame.event.wait()
 
 
 main = Main()
 while True:
-	main.update()
-	main.events()
+    main.update()
+    main.events()
 ```
 
 ---

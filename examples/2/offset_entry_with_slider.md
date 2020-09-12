@@ -56,9 +56,9 @@ class Main:
         for w in self.widgets:
             w.update()
 
-        self.slider.max = self.entry.get_label_length() - self.entry.width + self.entry.get_font_size()
+        self.slider.max = self.entry.get_text_pixel_length() - self.entry.width + self.entry._font_size
 
-        if self.entry.get_label_length() > self.entry.width:
+        if self.entry.get_text_pixel_length() > self.entry.width:
             self.entry.offset = self.slider.mark
 
         # Update the screen
@@ -66,8 +66,6 @@ class Main:
 
     # We can use a separate method for event handling
     def events(self):
-        # The loop does not need to have anything in it but we
-        # can use it however we want
         for event in pygame.event.get():
             if event.type == pygame.QUIT:
                 raise SystemExit  # This is just the same as sys.exit()
