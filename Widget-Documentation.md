@@ -1,5 +1,3 @@
-# Widget Documentation
-
 ### System Requirements
 
 * Pygame
