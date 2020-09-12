@@ -1,5 +1,3 @@
-# Basic example
-
 This is a very simple demonstration of how the widgets are used and how they look.
 
 ### Code
