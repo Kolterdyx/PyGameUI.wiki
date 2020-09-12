@@ -1,4 +1,3 @@
-# Entry widget
 ## class Entry(builtins.object)
 ### Description
 Entry widget for recieving user text input.
