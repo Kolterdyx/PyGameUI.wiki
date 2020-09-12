@@ -78,3 +78,4 @@ while True:
 
 ---
 [Back to README](https://github.com/Kolterdyx/PyGameUI#pygameui)
+[Back to wiki home](https://github.com/Kolterdyx/PyGameUI/wiki)

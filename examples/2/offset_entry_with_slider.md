@@ -96,4 +96,4 @@ while True:
 
 ---
 
-[Go back to index](../../index.md)
+[Go back to wiki home](https://github.com/Kolterdyx/PyGameUI/wiki)
