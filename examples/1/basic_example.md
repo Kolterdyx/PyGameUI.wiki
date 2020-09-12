@@ -112,7 +112,7 @@ while True:
 
 ### Screenshot
 
-![Basic example](screenshot.png)
+![Basic example](https://raw.githubusercontent.com/wiki/Kolterdyx/PyGameUI/examples/1/screenshot.png)
 
 ---
 

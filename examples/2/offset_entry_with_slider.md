@@ -84,15 +84,15 @@ while True:
 
 ### Screenshots
 
-![Screenshot 1](screenshot.png)
+![Screenshot 1](https://raw.githubusercontent.com/wiki/Kolterdyx/PyGameUI/examples/2/screenshot.png)
 
 ---
 
-![Screenshot 2](screenshot_2.png)
+![Screenshot 2](https://raw.githubusercontent.com/wiki/Kolterdyx/PyGameUI/examples/2/screenshot_2.png)
 
 ---
 
-![Screenshot 3](screenshot_3.png)
+![Screenshot 3](https://raw.githubusercontent.com/wiki/Kolterdyx/PyGameUI/examples/2/screenshot_3.png)
 
 ---
 
