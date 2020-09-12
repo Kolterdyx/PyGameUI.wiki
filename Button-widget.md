@@ -1,4 +1,3 @@
-# Button Widget
 ## class Button(builtins.object)
 ### Description
 
